@@ -1,0 +1,5 @@
+nums = range(1,51)
+total = 0
+for num in nums :
+    total += num
+print(f"the sum of numbers from 1 to 50 is: {total}")
